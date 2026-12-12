@@ -2,6 +2,7 @@
 
 import { ResumeLink } from "@/components/portfolio/resume-link";
 import { useLanguage } from "@/contexts/language-context";
+import { FULL_NAME } from "@/lib/site";
 
 export default function Footer() {
   const { t } = useLanguage();
@@ -12,7 +13,7 @@ export default function Footer() {
     <footer className="border-t">
       <div className="container flex flex-col gap-3 py-8 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
         <p>
-          © {year} Cauê Souza. {t("footer.rights")}
+          © {year} {FULL_NAME}. {t("footer.rights")}
         </p>
         <nav aria-label={t("nav.label.footer")} className="flex flex-wrap gap-x-5 gap-y-2">
           <a

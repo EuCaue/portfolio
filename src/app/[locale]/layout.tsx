@@ -6,7 +6,7 @@ import { MotionProvider } from "@/components/common/motion-provider";
 import Navbar from "@/components/common/navbar";
 import { ThemeProvider } from "@/components/common/theme-provider";
 import { LanguageProvider } from "@/contexts/language-context";
-import { PROFILES, SEO, SITE_URL } from "@/lib/site";
+import { FULL_NAME, PROFILES, SEO, SITE_URL } from "@/lib/site";
 import "../globals.css";
 
 const sans = Geist({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
@@ -29,6 +29,7 @@ export async function generateMetadata({
     description: seo.description,
     keywords: [
       "Cauê Souza",
+      FULL_NAME,
       seo.role,
       "React",
       "Next.js",
@@ -40,8 +41,8 @@ export async function generateMetadata({
       "Python",
       "Rust",
     ],
-    authors: [{ name: "Cauê Souza", url: SITE_URL }],
-    creator: "Cauê Souza",
+    authors: [{ name: FULL_NAME, url: SITE_URL }],
+    creator: FULL_NAME,
     openGraph: {
       type: "profile",
       url: `/${lang}`,
@@ -184,7 +185,8 @@ export default async function LocaleLayout({
                   __html: JSON.stringify({
                     "@context": "https://schema.org",
                     "@type": "Person",
-                    name: "Cauê Souza",
+                    name: FULL_NAME,
+                    alternateName: "Cauê Souza",
                     jobTitle: SEO[locale === "pt-br" ? "pt-br" : "en"].role,
                     url: `${SITE_URL}/${locale}`,
                     email: "mailto:souzacaue@proton.me",
