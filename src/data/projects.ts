@@ -57,6 +57,34 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    titleKey: "projects.cursors.title",
+    platform: "gnome",
+    descriptionKey: "projects.cursors.description",
+    video: {
+      poster: "/posters/cursors.webp",
+      sources: [
+        {
+          url: "https://github.com/user-attachments/assets/446a98fc-dc72-4efa-b324-ba7053181952",
+          type: "mp4",
+        },
+      ],
+    },
+    tags: [
+      "Python",
+      "GTK4",
+      "LibAdwaita",
+      "Meson",
+      "Flatpak",
+      "RPM",
+      "DEB",
+      "AppImage",
+      "GNOME",
+      "Open Source",
+    ],
+    github: "https://github.com/EuCaue/cursors",
+    featured: true,
+  },
+  {
     titleKey: "projects.visualThinking.title",
     platform: "ai",
     descriptionKey: "projects.visualThinking.description",

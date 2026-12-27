@@ -37,6 +37,7 @@ describe("order", () => {
     expect(projects.filter((p) => p.featured).map(projectSlug)).toEqual([
       "quick-lofi",
       "flexa",
+      "cursors",
       "visual-thinking",
       "blog",
       "scrolled",
@@ -59,12 +60,12 @@ describe("filterProjects", () => {
   });
   test("platform filter", () => {
     const gnome = filterProjects(projects, { platform: "gnome", tech: null });
-    expect(gnome.map(projectSlug)).toEqual(["quick-lofi", "flexa", "nautilus-copy"]);
+    expect(gnome.map(projectSlug)).toEqual(["quick-lofi", "flexa", "cursors", "nautilus-copy"]);
   });
   test("platform and tech combine", () => {
     expect(
       filterProjects(projects, { platform: "gnome", tech: "Python" }).map(projectSlug),
-    ).toEqual(["flexa", "nautilus-copy"]);
+    ).toEqual(["flexa", "cursors", "nautilus-copy"]);
   });
   test("impossible combination is empty", () => {
     expect(filterProjects(projects, { platform: "cli", tech: "Python" })).toEqual([]);

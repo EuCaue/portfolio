@@ -84,6 +84,10 @@ export const en = {
   "projects.flexa.description":
     "Flexa takes a Windows cursor theme and converts it so it works on Linux. It's a native GNOME app written in Python and GTK4, shipped as Flatpak and RPM.",
 
+  "projects.cursors.title": "Cursors",
+  "projects.cursors.description":
+    "Cursors shows every cursor of every theme installed on your Linux desktop, at any size and with the exact click point. You can try a theme with your real pointer and apply it without leaving the app. It's a native GNOME app written in Python and GTK4, shipped as Flatpak, RPM, DEB and AppImage.",
+
   "projects.quickLofi.title": "Quick Lofi",
   "projects.quickLofi.description":
     "Lo-fi radio one click away, right in the GNOME top bar. It has more than 10,000 downloads on the GNOME Extensions site.",

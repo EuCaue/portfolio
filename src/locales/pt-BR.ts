@@ -86,6 +86,10 @@ export const ptBR: Record<TranslationKeys, string> = {
   "projects.flexa.description":
     "O Flexa pega um tema de cursor do Windows e converte para funcionar no Linux. É um app nativo do GNOME, escrito em Python e GTK4, distribuído em Flatpak e RPM.",
 
+  "projects.cursors.title": "Cursors",
+  "projects.cursors.description":
+    "O Cursors mostra todos os cursores de todos os temas instalados no seu Linux, em qualquer tamanho e com o ponto exato do clique. Dá para testar um tema com o ponteiro de verdade e aplicar sem sair do app. É um app nativo do GNOME, escrito em Python e GTK4, distribuído em Flatpak, RPM, DEB e AppImage.",
+
   "projects.quickLofi.title": "Quick Lofi",
   "projects.quickLofi.description":
     "Rádio lo-fi a um clique, direto na barra superior do GNOME. Tem mais de 10.000 downloads no site de extensões do GNOME.",
